@@ -1,0 +1,971 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3104E8312E64E8C9001F569A /* byeWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 3104E80E2E64E8C7001F569A /* byeWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3104E8432E64EDBD001F569A /* HealthKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3104E8412E64EDBD001F569A /* HealthKitUI.framework */; };
+		3104E8442E64EDBD001F569A /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3104E8422E64EDBD001F569A /* HealthKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3104E81E2E64E8C9001F569A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3104E80D2E64E8C7001F569A;
+			remoteInfo = "byeWatch Watch App";
+		};
+		3104E8282E64E8C9001F569A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3104E80D2E64E8C7001F569A;
+			remoteInfo = "byeWatch Watch App";
+		};
+		3104E82F2E64E8C9001F569A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3104E80D2E64E8C7001F569A;
+			remoteInfo = "byeWatch Watch App";
+		};
+		31E3A1C52E61CAD600EBD5B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31E3A1B32E61CACC00EBD5B8;
+			remoteInfo = helloWatch;
+		};
+		31E3A1CF2E61CAD600EBD5B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31E3A1B32E61CACC00EBD5B8;
+			remoteInfo = helloWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3104E8322E64E8C9001F569A /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				3104E8312E64E8C9001F569A /* byeWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3104E80E2E64E8C7001F569A /* byeWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "byeWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3104E81D2E64E8C9001F569A /* byeWatch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "byeWatch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3104E8272E64E8C9001F569A /* byeWatch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "byeWatch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3104E8412E64EDBD001F569A /* HealthKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKitUI.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.2.sdk/System/Library/Frameworks/HealthKitUI.framework; sourceTree = DEVELOPER_DIR; };
+		3104E8422E64EDBD001F569A /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.2.sdk/System/Library/Frameworks/HealthKit.framework; sourceTree = DEVELOPER_DIR; };
+		31E3A1B42E61CACC00EBD5B8 /* helloWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = helloWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		31E3A1C42E61CAD600EBD5B8 /* helloWatchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = helloWatchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		31E3A1CE2E61CAD600EBD5B8 /* helloWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = helloWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3104E80F2E64E8C7001F569A /* byeWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "byeWatch Watch App";
+			sourceTree = "<group>";
+		};
+		3104E8202E64E8C9001F569A /* byeWatch Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "byeWatch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		3104E82A2E64E8C9001F569A /* byeWatch Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "byeWatch Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		31E3A1B62E61CACC00EBD5B8 /* helloWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = helloWatch;
+			sourceTree = "<group>";
+		};
+		31E3A1C72E61CAD600EBD5B8 /* helloWatchTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = helloWatchTests;
+			sourceTree = "<group>";
+		};
+		31E3A1D12E61CAD600EBD5B8 /* helloWatchUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = helloWatchUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3104E80B2E64E8C7001F569A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3104E8432E64EDBD001F569A /* HealthKitUI.framework in Frameworks */,
+				3104E8442E64EDBD001F569A /* HealthKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E81A2E64E8C9001F569A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E8242E64E8C9001F569A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1B12E61CACC00EBD5B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1C12E61CAD600EBD5B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1CB2E61CAD600EBD5B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3104E83C2E64EDA7001F569A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3104E8422E64EDBD001F569A /* HealthKit.framework */,
+				3104E8412E64EDBD001F569A /* HealthKitUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		31E3A1AB2E61CACC00EBD5B8 = {
+			isa = PBXGroup;
+			children = (
+				31E3A1B62E61CACC00EBD5B8 /* helloWatch */,
+				31E3A1C72E61CAD600EBD5B8 /* helloWatchTests */,
+				31E3A1D12E61CAD600EBD5B8 /* helloWatchUITests */,
+				3104E80F2E64E8C7001F569A /* byeWatch Watch App */,
+				3104E8202E64E8C9001F569A /* byeWatch Watch AppTests */,
+				3104E82A2E64E8C9001F569A /* byeWatch Watch AppUITests */,
+				3104E83C2E64EDA7001F569A /* Frameworks */,
+				31E3A1B52E61CACC00EBD5B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		31E3A1B52E61CACC00EBD5B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				31E3A1B42E61CACC00EBD5B8 /* helloWatch.app */,
+				31E3A1C42E61CAD600EBD5B8 /* helloWatchTests.xctest */,
+				31E3A1CE2E61CAD600EBD5B8 /* helloWatchUITests.xctest */,
+				3104E80E2E64E8C7001F569A /* byeWatch Watch App.app */,
+				3104E81D2E64E8C9001F569A /* byeWatch Watch AppTests.xctest */,
+				3104E8272E64E8C9001F569A /* byeWatch Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3104E80D2E64E8C7001F569A /* byeWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3104E8392E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch App" */;
+			buildPhases = (
+				3104E80A2E64E8C7001F569A /* Sources */,
+				3104E80B2E64E8C7001F569A /* Frameworks */,
+				3104E80C2E64E8C7001F569A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3104E80F2E64E8C7001F569A /* byeWatch Watch App */,
+			);
+			name = "byeWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "byeWatch Watch App";
+			productReference = 3104E80E2E64E8C7001F569A /* byeWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3104E81C2E64E8C9001F569A /* byeWatch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3104E83A2E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch AppTests" */;
+			buildPhases = (
+				3104E8192E64E8C9001F569A /* Sources */,
+				3104E81A2E64E8C9001F569A /* Frameworks */,
+				3104E81B2E64E8C9001F569A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3104E81F2E64E8C9001F569A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3104E8202E64E8C9001F569A /* byeWatch Watch AppTests */,
+			);
+			name = "byeWatch Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "byeWatch Watch AppTests";
+			productReference = 3104E81D2E64E8C9001F569A /* byeWatch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3104E8262E64E8C9001F569A /* byeWatch Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3104E83B2E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch AppUITests" */;
+			buildPhases = (
+				3104E8232E64E8C9001F569A /* Sources */,
+				3104E8242E64E8C9001F569A /* Frameworks */,
+				3104E8252E64E8C9001F569A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3104E8292E64E8C9001F569A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3104E82A2E64E8C9001F569A /* byeWatch Watch AppUITests */,
+			);
+			name = "byeWatch Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "byeWatch Watch AppUITests";
+			productReference = 3104E8272E64E8C9001F569A /* byeWatch Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		31E3A1B32E61CACC00EBD5B8 /* helloWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31E3A1D82E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatch" */;
+			buildPhases = (
+				31E3A1B02E61CACC00EBD5B8 /* Sources */,
+				31E3A1B12E61CACC00EBD5B8 /* Frameworks */,
+				31E3A1B22E61CACC00EBD5B8 /* Resources */,
+				3104E8322E64E8C9001F569A /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3104E8302E64E8C9001F569A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				31E3A1B62E61CACC00EBD5B8 /* helloWatch */,
+			);
+			name = helloWatch;
+			packageProductDependencies = (
+			);
+			productName = helloWatch;
+			productReference = 31E3A1B42E61CACC00EBD5B8 /* helloWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		31E3A1C32E61CAD600EBD5B8 /* helloWatchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31E3A1DB2E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatchTests" */;
+			buildPhases = (
+				31E3A1C02E61CAD600EBD5B8 /* Sources */,
+				31E3A1C12E61CAD600EBD5B8 /* Frameworks */,
+				31E3A1C22E61CAD600EBD5B8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				31E3A1C62E61CAD600EBD5B8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				31E3A1C72E61CAD600EBD5B8 /* helloWatchTests */,
+			);
+			name = helloWatchTests;
+			packageProductDependencies = (
+			);
+			productName = helloWatchTests;
+			productReference = 31E3A1C42E61CAD600EBD5B8 /* helloWatchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		31E3A1CD2E61CAD600EBD5B8 /* helloWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31E3A1DE2E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatchUITests" */;
+			buildPhases = (
+				31E3A1CA2E61CAD600EBD5B8 /* Sources */,
+				31E3A1CB2E61CAD600EBD5B8 /* Frameworks */,
+				31E3A1CC2E61CAD600EBD5B8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				31E3A1D02E61CAD600EBD5B8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				31E3A1D12E61CAD600EBD5B8 /* helloWatchUITests */,
+			);
+			name = helloWatchUITests;
+			packageProductDependencies = (
+			);
+			productName = helloWatchUITests;
+			productReference = 31E3A1CE2E61CAD600EBD5B8 /* helloWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		31E3A1AC2E61CACC00EBD5B8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					3104E80D2E64E8C7001F569A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					3104E81C2E64E8C9001F569A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3104E80D2E64E8C7001F569A;
+					};
+					3104E8262E64E8C9001F569A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3104E80D2E64E8C7001F569A;
+					};
+					31E3A1B32E61CACC00EBD5B8 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					31E3A1C32E61CAD600EBD5B8 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 31E3A1B32E61CACC00EBD5B8;
+					};
+					31E3A1CD2E61CAD600EBD5B8 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 31E3A1B32E61CACC00EBD5B8;
+					};
+				};
+			};
+			buildConfigurationList = 31E3A1AF2E61CACC00EBD5B8 /* Build configuration list for PBXProject "helloWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 31E3A1AB2E61CACC00EBD5B8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 31E3A1B52E61CACC00EBD5B8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				31E3A1B32E61CACC00EBD5B8 /* helloWatch */,
+				31E3A1C32E61CAD600EBD5B8 /* helloWatchTests */,
+				31E3A1CD2E61CAD600EBD5B8 /* helloWatchUITests */,
+				3104E80D2E64E8C7001F569A /* byeWatch Watch App */,
+				3104E81C2E64E8C9001F569A /* byeWatch Watch AppTests */,
+				3104E8262E64E8C9001F569A /* byeWatch Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3104E80C2E64E8C7001F569A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E81B2E64E8C9001F569A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E8252E64E8C9001F569A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1B22E61CACC00EBD5B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1C22E61CAD600EBD5B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1CC2E61CAD600EBD5B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3104E80A2E64E8C7001F569A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E8192E64E8C9001F569A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3104E8232E64E8C9001F569A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1B02E61CACC00EBD5B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1C02E61CAD600EBD5B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31E3A1CA2E61CAD600EBD5B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3104E81F2E64E8C9001F569A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3104E80D2E64E8C7001F569A /* byeWatch Watch App */;
+			targetProxy = 3104E81E2E64E8C9001F569A /* PBXContainerItemProxy */;
+		};
+		3104E8292E64E8C9001F569A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3104E80D2E64E8C7001F569A /* byeWatch Watch App */;
+			targetProxy = 3104E8282E64E8C9001F569A /* PBXContainerItemProxy */;
+		};
+		3104E8302E64E8C9001F569A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3104E80D2E64E8C7001F569A /* byeWatch Watch App */;
+			targetProxy = 3104E82F2E64E8C9001F569A /* PBXContainerItemProxy */;
+		};
+		31E3A1C62E61CAD600EBD5B8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31E3A1B32E61CACC00EBD5B8 /* helloWatch */;
+			targetProxy = 31E3A1C52E61CAD600EBD5B8 /* PBXContainerItemProxy */;
+		};
+		31E3A1D02E61CAD600EBD5B8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31E3A1B32E61CACC00EBD5B8 /* helloWatch */;
+			targetProxy = 31E3A1CF2E61CAD600EBD5B8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3104E8332E64E8C9001F569A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "byeWatch Watch App/byeWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"byeWatch Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = 57KY8J228F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "byeWatch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = byeWatch;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "App reads steps and heart rate to show your daily summary.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.zombewnew.helloWatch;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatch.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		3104E8342E64E8C9001F569A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "byeWatch Watch App/byeWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"byeWatch Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = 57KY8J228F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "byeWatch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = byeWatch;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "App reads steps and heart rate to show your daily summary.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.zombewnew.helloWatch;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatch.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		3104E8352E64E8C9001F569A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zombewnew.byeWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/byeWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/byeWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		3104E8362E64E8C9001F569A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zombewnew.byeWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/byeWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/byeWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		3104E8372E64E8C9001F569A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zombewnew.byeWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "byeWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		3104E8382E64E8C9001F569A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zombewnew.byeWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "byeWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		31E3A1D62E61CAD600EBD5B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		31E3A1D72E61CAD600EBD5B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		31E3A1D92E61CAD600EBD5B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = helloWatch/helloWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"helloWatch/Preview Content\"";
+				DEVELOPMENT_TEAM = 57KY8J228F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "App reads steps and heart rate to show your daily summary.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		31E3A1DA2E61CAD600EBD5B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = helloWatch/helloWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"helloWatch/Preview Content\"";
+				DEVELOPMENT_TEAM = 57KY8J228F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "App reads steps and heart rate to show your daily summary.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		31E3A1DC2E61CAD600EBD5B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/helloWatch.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/helloWatch";
+			};
+			name = Debug;
+		};
+		31E3A1DD2E61CAD600EBD5B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/helloWatch.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/helloWatch";
+			};
+			name = Release;
+		};
+		31E3A1DF2E61CAD600EBD5B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatchUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = helloWatch;
+			};
+			name = Debug;
+		};
+		31E3A1E02E61CAD600EBD5B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zombewnew.helloWatchUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = helloWatch;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3104E8392E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3104E8332E64E8C9001F569A /* Debug */,
+				3104E8342E64E8C9001F569A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3104E83A2E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3104E8352E64E8C9001F569A /* Debug */,
+				3104E8362E64E8C9001F569A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3104E83B2E64E8C9001F569A /* Build configuration list for PBXNativeTarget "byeWatch Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3104E8372E64E8C9001F569A /* Debug */,
+				3104E8382E64E8C9001F569A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E3A1AF2E61CACC00EBD5B8 /* Build configuration list for PBXProject "helloWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31E3A1D62E61CAD600EBD5B8 /* Debug */,
+				31E3A1D72E61CAD600EBD5B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E3A1D82E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31E3A1D92E61CAD600EBD5B8 /* Debug */,
+				31E3A1DA2E61CAD600EBD5B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E3A1DB2E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31E3A1DC2E61CAD600EBD5B8 /* Debug */,
+				31E3A1DD2E61CAD600EBD5B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E3A1DE2E61CAD600EBD5B8 /* Build configuration list for PBXNativeTarget "helloWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31E3A1DF2E61CAD600EBD5B8 /* Debug */,
+				31E3A1E02E61CAD600EBD5B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 31E3A1AC2E61CACC00EBD5B8 /* Project object */;
+}
